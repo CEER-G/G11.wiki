@@ -1,5 +1,6 @@
 ### Power factor calculations:
 P=2piNT/6
+
 T=Torque /N=no. of rotations per minute
 
 p=(2* 3.14* 60*2.36)/60
